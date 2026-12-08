@@ -1,0 +1,17 @@
+6765
+1,4,9,16,25,36,49,64,81,100
+3	b	c
+ 3.14|ff|"a\
+b"|nil
+<hello> <world> <from> <lua>	4
+1	11	key	value
+one;two;three;
+16	1000	35	12	nil
+-4	9	1	2	1024
+15	-2147483648	000000ff	6
+43200
+false	stack overflow
+2	20
+x!
+31	x-x-x	HELLO	97	98	99
+3	true	true

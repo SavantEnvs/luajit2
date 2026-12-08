@@ -1,0 +1,6 @@
+1	2	3	b	true	false
+false	unexpected end of buffer
+24	8	16
+false	'<identifier>' expected near '<eof>'
+9223372036854775807LL	24ULL	0+1i
+42

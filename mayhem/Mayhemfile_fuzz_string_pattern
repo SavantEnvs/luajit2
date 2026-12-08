@@ -1,0 +1,9 @@
+project: savantenvs/luajit2
+target: fuzz-string-pattern
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-string-pattern/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_string_pattern
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/luajit2
+target: fuzz-bytecode-load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-bytecode-load/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bytecode_load
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,12 @@
+local buf = require("string.buffer")
+local v = buf.decode(buf.encode({1, 2, 3, a = "b", nested = {true, false}}))
+print(v[1], v[2], v[3], v.a, v.nested[1], v.nested[2])
+print(pcall(buf.decode, "\255\255"))
+local ffi = require("ffi")
+ffi.cdef[[ typedef struct { int a; double b; char c[3]; } foo_t; ]]
+print(ffi.sizeof("foo_t"), ffi.alignof("foo_t"), ffi.offsetof("foo_t", "c"))
+print(pcall(ffi.cdef, "struct { int"))
+print(tostring(0x7fffffffffffffffLL), 12ULL * 2, tostring(1i))
+local f = loadstring("return 1 + ...")
+local g = loadstring(string.dump(f))
+print(g(41))

@@ -1,0 +1,9 @@
+project: savantenvs/luajit2
+target: fuzz-strscan
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-strscan/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_strscan
+    libfuzzer: true
+    timeout: 10

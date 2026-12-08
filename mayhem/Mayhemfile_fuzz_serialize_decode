@@ -1,0 +1,9 @@
+project: savantenvs/luajit2
+target: fuzz-serialize-decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-serialize-decode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_serialize_decode
+    libfuzzer: true
+    timeout: 10

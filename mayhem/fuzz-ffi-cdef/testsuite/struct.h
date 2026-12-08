@@ -1,0 +1,1 @@
+typedef struct { int a; double b; char c[3]; } foo_t;
